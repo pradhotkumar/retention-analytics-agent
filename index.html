@@ -2077,7 +2077,7 @@
         return {
           reply:
             `### Grounded CSV & OB Knowledge Base Summary\n\n` +
-            `From **`${csvKb.filename}`** (${csvKb.raw_records} records, ${csvKb.raw_exits} exits / ${csvKb.raw_attrition_pct}%):\n` +
+            `From **\`${csvKb.filename}\`** (${csvKb.raw_records} records, ${csvKb.raw_exits} exits / ${csvKb.raw_attrition_pct}%):\n` +
             `- **Overtime Signal (JD-R):** OverTime=Yes exits at \`${csvKb.raw_overtime_yes_attrition_pct}%\` vs \`${csvKb.raw_overtime_no_attrition_pct}%\` for OverTime=No.\n` +
             `- **Normalized 2023-2026 Cohort:** ${fk.active_headcount} active, ${fk.total_exits} exits (${fk.voluntary_exits} voluntary), ${fk.retention_rate_pct}% retention, INR ${fk.replacement_cost_lakhs}L replacement cost.\n` +
             `- **OB Frameworks:** ${kb.ob_frameworks.map((f) => f.name).join(", ")}.`,
