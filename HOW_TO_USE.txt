@@ -1,0 +1,46 @@
+======================================================================
+   RETENTION ANALYTICS AGENT — QUICK START GUIDE (3 SIMPLE STEPS)
+======================================================================
+
+No coding, no terminal commands, and no manual setup are required.
+
+STEP 1: OPEN THE APPLICATION
+----------------------------
+* Windows: Double-click  Start_Retention_App.bat
+* Mac:     Double-click  Start_Retention_App.command
+           (First-time Mac tip: If macOS asks for permission, right-click
+            Start_Retention_App.command -> Open -> Open. If it still says
+            permission denied once, open Terminal in this folder and run:
+            chmod +x Start_Retention_App.command)
+
+Your default web browser will open automatically in a few seconds.
+Please leave the small launcher window open in the background while
+using the dashboard, and close it when you are finished.
+
+(Tip: You can also open index.html directly or host this folder on
+GitHub Pages—see README.md for the 4-step GitHub Pages link guide!)
+
+
+STEP 2: CHOOSE AI MODE (OPTIONAL — WORKS OUT OF THE BOX)
+--------------------------------------------------------
+* The AI Retention Agent already works immediately in
+  "Built-in Offline Analytics" mode—no API key is required.
+* Optional: If you want conversational AI summaries powered by a free
+  cloud model, click "Optional AI Key Settings" at the top right of
+  the dashboard and paste a free OpenRouter API key (openrouter.ai).
+
+
+STEP 3: EXPLORE, FILTER & ASK THE AI AGENT
+------------------------------------------
+1. Use the top Department and Year (2023-2026) filters to inspect any
+   department or cohort.
+2. Explore the 6 executive tabs:
+   - Overview: Turnover %, Retention %, Regrettable Attrition & Cost
+   - Pulse, Performance & Satisfaction: 3-Pillar HR Psychology drivers
+   - Workforce & Exits: Dept tables, Job Levels & Exit Interview Themes
+   - Cost & 2027 Forecast: 2027 projections & What-If Savings slider
+   - HR Action Plan: Prioritized 0-12 month MBA retention roadmap
+   - AI Retention Agent: Click any quick MBA prompt or ask a question
+3. Ethical Governance Control: Individual employee risk scoring or
+   ranking is strictly disabled across the entire application.
+======================================================================
